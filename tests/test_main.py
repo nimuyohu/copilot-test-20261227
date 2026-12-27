@@ -2,7 +2,7 @@ from datetime import datetime, timedelta, timezone
 
 from fastapi.testclient import TestClient
 
-from main import app
+from src.main import app
 
 
 def test_get_datetime():

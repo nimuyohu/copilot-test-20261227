@@ -4,7 +4,7 @@
 
 ```sh
 python -m pip install -r requirements.txt
-uvicorn main:app
+uvicorn src.main:app
 ```
 
 `GET /datetime` はUTCの日時をISO 8601形式で返します。
