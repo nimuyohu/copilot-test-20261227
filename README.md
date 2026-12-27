@@ -13,4 +13,10 @@ uvicorn src.main:app
 {"datetime": "2026-12-27T03:25:24.826000Z"}
 ```
 
+`GET /tomorrow` はUTCの日付の1日後を`YYYY-MM-DD`形式で返します。
+
+```json
+{"date": "2026-12-28"}
+```
+
 テストは `python -m pytest` で実行できます。
