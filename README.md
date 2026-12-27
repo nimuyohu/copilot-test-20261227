@@ -1,1 +1,16 @@
 # copilot-test-20261227
+
+現在日時を返すFastAPIアプリです。Python 3.11以降が必要です。
+
+```sh
+python -m pip install -r requirements.txt
+uvicorn main:app
+```
+
+`GET /datetime` はUTCの日時をISO 8601形式で返します。
+
+```json
+{"datetime": "2026-12-27T03:25:24.826000Z"}
+```
+
+テストは `python -m pytest` で実行できます。
