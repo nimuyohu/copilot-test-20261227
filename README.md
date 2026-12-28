@@ -20,3 +20,4 @@ uvicorn src.main:app
 ```
 
 テストは `python -m pytest` で実行できます。
+GitHub Actionsでも、push時に自動実行されます。
